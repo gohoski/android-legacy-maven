@@ -1,0 +1,4 @@
+Android Gradle Plugin (AGP) and Android SDK Tools
+Copyright (c) The Android Open Source Project / Google LLC
+
+This repository redistributes unmodified binary compiled artifacts of the Android Gradle Plugin (version 2.3.2) and related build tools under the Apache License, Version 2.0.
